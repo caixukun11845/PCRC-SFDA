@@ -1,0 +1,6 @@
+torch
+numpy>=1.23.5,<2.3
+scipy
+h5py
+tqdm
+scikit-image
